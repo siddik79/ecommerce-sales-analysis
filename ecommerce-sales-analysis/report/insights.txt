@@ -1,0 +1,4 @@
+1. The North region has the highest total sales, indicating stronger customer demand in this area.
+2. A small number of products contribute a large portion of overall revenue.
+3. Monthly sales show variation over time, suggesting possible seasonal trends.
+4. Some products have significantly lower sales and may require promotion or review.
